@@ -1,0 +1,12 @@
+data_raw/
+LOM/
+*.csv
+*.md
+.DS_Store
+.Rhistory
+.RData
+.Renviron
+*.env
+.env*
+renv/library/
+.claude/

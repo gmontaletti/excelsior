@@ -1,0 +1,20 @@
+# Dati scaricati e output rigenerabili
+data_raw/
+output/
+LOM/
+*.fst
+
+# Credenziali e pacchetti di distribuzione
+excelsior.env
+*.env
+!excelsior.env.example
+excelsior_deploy.zip
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+
+# Sistema
+.DS_Store
