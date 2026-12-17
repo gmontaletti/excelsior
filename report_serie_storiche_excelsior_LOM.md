@@ -21,7 +21,7 @@ I file effettivamente scaricabili sono 19, non 24. I sei mesi mancanti non pregi
 | Competenze richieste | Presente (Tavola 5) | Assente |
 | Serie storica | Assente | Tavola 13 (foglio `Tav10`) |
 
-I nomi dei fogli non coincidono con la numerazione delle tavole. Nel layout recente il foglio `Tav3` contiene la Tavola 6, il foglio `Tav10` la Tavola 13. L'identificazione va fatta sul titolo in cella B2, non sul nome del foglio.
+I nomi dei fogli non coincidono con la numerazione delle tavole. Nel layout recente il foglio `Tav3` contiene la Tavola 6, il foglio `Tav10` la Tavola 13. L'identificazione va fatta sul titolo in cella A2, non sul nome del foglio.
 
 ## 3. Serie ricostruibili
 
@@ -53,7 +53,7 @@ Confronto tra prima pubblicazione e valore riportato in Tavola 13 (totale Lombar
 | Giugno 2025 | 93.620 | 95.180 | +1,7% |
 | Luglio 2025 - luglio 2026 | | | Nessuna, salvo l'arrotondamento |
 
-Tre mesi del 2025 risultano quindi rivisti al rialzo. Gli altri coincidono con la prima pubblicazione.
+Correzione del 17 dicembre 2026: la differenza di aprile-giugno 2025 non è una revisione. I bollettini di quei tre mesi escludono il settore primario dal totale, che comprende solo industria e servizi. Le differenze (2.250, 2.180, 1.560) coincidono, a meno dell'arrotondamento, con le entrate del settore primario riportate in Tavola 13 (2.240, 2.190, 1.560). Il settore primario compare nei bollettini da luglio 2025; da quel mese i valori coincidono con la Tavola 13. Vedi `report_tavole_trasversali.md`.
 
 ### 3.3 Variabili disponibili solo come sezione trasversale mensile
 
